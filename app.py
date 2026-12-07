@@ -69,12 +69,12 @@ else:
 
 st.subheader("Overview")
 col1, col2, col3, col4 = st.columns(4)
-col1.metric("Historical Revenue", f"${filtered['sales'].sum():,.0f}")
-col2.metric("Average Daily Revenue", f"${filtered['sales'].mean():,.0f}")
+col1.metric("Historical Revenue", f"£{filtered['sales'].sum():,.0f}")
+col2.metric("Average Daily Revenue", f"£{filtered['sales'].mean():,.0f}")
 highest_row = filtered.loc[filtered["sales"].idxmax()]
-col3.metric("Highest Sales Day", f"${highest_row['sales']:,.0f}")
+col3.metric("Highest Sales Day", f"£{highest_row['sales']:,.0f}")
 if forecast is not None:
-    col4.metric("Expected Future Revenue", f"${forecast['predicted_sales'].sum():,.0f}")
+    col4.metric("Expected Future Revenue", f"£{forecast['predicted_sales'].sum():,.0f}")
 else:
     col4.metric("Forecast Horizon", f"{forecast_horizon} days")
 
