@@ -1,0 +1,43 @@
+# Python and test caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system, editor, and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# Downloaded source data and large generated transaction exports
+data/raw/*.zip
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.csv
+data/processed/cleaned_transactions.csv
+
+# Reproducible trained model
+models/*.joblib
+
+# Keep small, useful generated results in version control
+outputs/reports/*
+!outputs/reports/*.csv
+outputs/visualizations/*
+!outputs/visualizations/*.png

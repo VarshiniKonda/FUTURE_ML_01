@@ -1,0 +1,12 @@
+metric,value
+historical_total_revenue,10642110.804
+average_daily_revenue,28454.84172192513
+highest_sales_day,2011-12-09
+lowest_sales_day,2010-12-04
+forecast_horizon,30
+forecast_total_revenue,1201174.1901874987
+forecast_average_daily,40039.13967291662
+selected_model,Extra Trees
+one_step_evaluation,One-step-ahead using actual prior observations
+recursive_backtest_days,30
+selected_model_recursive_MAE,13123.941017833356
